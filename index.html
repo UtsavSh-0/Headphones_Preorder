@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sony WH-1000XM6 — Silence, Perfected.</title>
+  <meta name="description" content="Experience the flagship wireless noise-cancelling headphones by Sony. Precision-engineered with custom drivers, adaptive cancellation, and studio-grade sound.">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Minimal Preloader -->
+  <div id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo">Sony</div>
+      <div class="preloader-track">
+        <div id="preloader-progress-bar"></div>
+      </div>
+      <div id="preloader-percent">0%</div>
+    </div>
+  </div>
+
+  <!-- Apple-Style Translucent Top Navigation Bar -->
+  <header class="nav-container" id="main-nav">
+    <div class="nav-content">
+      <a href="#" class="nav-logo">WH-1000XM6</a>
+      <ul class="nav-links">
+        <li><a href="#hero-marker" class="nav-link">Overview</a></li>
+        <li><a href="#engineering-marker" class="nav-link">Technology</a></li>
+        <li><a href="#anc-marker" class="nav-link">Noise Cancelling</a></li>
+        <li><a href="#sound-marker" class="nav-link">Specs</a></li>
+      </ul>
+      <a href="#cta-marker" class="cta-button">Experience WH-1000XM6</a>
+    </div>
+  </header>
+
+  <!-- Editorial UI Grid Hints -->
+  <div class="grid-lines">
+    <div class="grid-line"></div>
+    <div class="grid-line"></div>
+  </div>
+
+  <!-- Scrolling Mouse/Wheel Indicator -->
+  <div class="scroll-indicator" id="scroll-indicator">
+    <span>Scroll to reveal</span>
+    <div class="scroll-indicator-mouse">
+      <div class="scroll-indicator-wheel"></div>
+    </div>
+  </div>
+
+  <!-- Main Scrollytelling Container -->
+  <div class="scrolly-container">
+    
+    <!-- Sticky Full-Screen Viewport -->
+    <div class="sticky-viewport">
+      
+      <!-- Ambient back glow behind canvas -->
+      <div class="ambient-glow"></div>
+      
+      <!-- Hardware Accelerated Canvas -->
+      <div class="canvas-container">
+        <canvas id="scrollytelling-canvas"></canvas>
+      </div>
+
+      <!-- Interactive Hotspots Overlay (Only visible in Exploded View 50% - 85%) -->
+      <div class="annotations-overlay" id="annotations-overlay">
+        
+        <!-- Hotspot 1: Power Core / Battery -->
+        <div class="hotspot left" id="hotspot-battery" style="top: 73%; left: 27%;">
+          <div class="hotspot-trigger">
+            <div class="hotspot-pulse"></div>
+          </div>
+          <div class="hotspot-card">
+            <h4>Solid-State Power Core</h4>
+            <p>High-capacity solid-state cells delivering 60 hours of play time. 10-minute quick charge yields 5 hours of continuous listening.</p>
+          </div>
+        </div>
+
+        <!-- Hotspot 2: Processor / Board -->
+        <div class="hotspot left" id="hotspot-processor" style="top: 65%; left: 33%;">
+          <div class="hotspot-trigger">
+            <div class="hotspot-pulse"></div>
+          </div>
+          <div class="hotspot-card">
+            <h4>Sony V3 processor</h4>
+            <p>Dual-chip digital processing engine. Analyzes atmospheric pressure and ambient noise profiles at 80,000 times per second for instant adaptation.</p>
+          </div>
+        </div>
+
+        <!-- Hotspot 3: Microphones -->
+        <div class="hotspot right" id="hotspot-mics" style="top: 65%; left: 59%;">
+          <div class="hotspot-trigger">
+            <div class="hotspot-pulse"></div>
+          </div>
+          <div class="hotspot-card">
+            <h4>12-Mic ANC Array</h4>
+            <p>Precision-calibrated microphone slots measuring inside and outside acoustic waves to isolate your audio profile from ambient noise.</p>
+          </div>
+        </div>
+
+        <!-- Hotspot 4: Sound Driver -->
+        <div class="hotspot right" id="hotspot-driver" style="top: 63%; left: 72%;">
+          <div class="hotspot-trigger">
+            <div class="hotspot-pulse"></div>
+          </div>
+          <div class="hotspot-card">
+            <h4>45mm Carbon Fiber Driver</h4>
+            <p>Custom-engineered high-compliance diaphragm offering flat frequency response. Restores detailed highs and provides powerful, punchy bass response.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Floating Scroll-narrative Overlays -->
+      <div class="scroll-sections">
+        
+        <!-- Section 1: Hero Intro -->
+        <section class="scroll-section centered active" id="hero-section">
+          <div class="text-block">
+            <span class="subtitle">Introducing</span>
+            <h2 class="title-gradient title-glow">Sony WH-1000XM6</h2>
+            <p class="body-text">Silence, perfected. Flagship wireless noise cancelling, re-engineered for a world that never stops.</p>
+          </div>
+        </section>
+
+        <!-- Section 2: Engineering Reveal -->
+        <section class="scroll-section" id="engineering-section">
+          <div class="text-block">
+            <span class="subtitle">Engineering</span>
+            <h2>Precision-engineered for silence.</h2>
+            <p class="body-text">Custom drivers, sealed acoustic chambers, and optimized internal airflow deliver studio-grade clarity.</p>
+            <p class="body-text">Every component is tuned for acoustic balance, structural durability, and weightless comfort—hour after hour.</p>
+          </div>
+        </section>
+
+        <!-- Section 3: Noise Cancelling & Mics -->
+        <section class="scroll-section" id="anc-section" style="justify-content: flex-end;">
+          <div class="text-block">
+            <span class="subtitle">Adaptation</span>
+            <h2>Adaptive noise cancelling, redefined.</h2>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <div class="feature-bullet"></div>
+                <span>Multi-microphone array listens in every direction for absolute spatial isolation.</span>
+              </li>
+              <li class="feature-item">
+                <div class="feature-bullet"></div>
+                <span>AI-driven real-time pressure analysis adapts to your altitude and cabin noises.</span>
+              </li>
+              <li class="feature-item">
+                <div class="feature-bullet"></div>
+                <span>Music profiles stay pure—planes, street noise, and crowds fade into silence.</span>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Section 4: Sound & AI Upscaling -->
+        <section class="scroll-section" id="sound-section">
+          <div class="text-block">
+            <span class="subtitle">Acoustics</span>
+            <h2>Immersive, lifelike sound.</h2>
+            <p class="body-text">High-performance custom 45mm drivers unlock spectacular detail, acoustic depth, and instruments textures in every track.</p>
+            <p class="body-text">Real-time DSEE Extreme AI upscaling intelligently restores lost frequencies from compressed audio, placing you in the center of the recording studio.</p>
+          </div>
+        </section>
+
+        <!-- Section 5: Reassembly & CTA -->
+        <section class="scroll-section centered" id="cta-section">
+          <div class="text-block">
+            <span class="subtitle">Conclude</span>
+            <h2 class="title-gradient">Hear everything. Feel nothing else.</h2>
+            <p class="body-text" style="max-width: 580px; margin: 0 auto 28px;">WH-1000XM6. Designed for absolute focus, crafted for unparalleled all-day comfort.</p>
+            <div class="outro-cta-wrapper">
+              <a href="#" class="cta-button hero-cta">Pre-order WH-1000XM6</a>
+              <a href="#" class="specs-link">See full specs</a>
+            </div>
+            <p class="footer-microcopy">Engineered for airports, offices, and everything in between.</p>
+          </div>
+        </section>
+
+      </div>
+
+    </div>
+
+    <!-- Hidden scroll anchor points for smooth navigation navigation if clicked -->
+    <div id="hero-marker" style="position: absolute; top: 0;"></div>
+    <div id="engineering-marker" style="position: absolute; top: 20%;"></div>
+    <div id="anc-marker" style="position: absolute; top: 45%;"></div>
+    <div id="sound-marker" style="position: absolute; top: 70%;"></div>
+    <div id="cta-marker" style="position: absolute; top: 90%;"></div>
+
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
